@@ -1,0 +1,11 @@
+name,family,score
+Trojan.Generic.001,Trojan,0.95
+Trojan.Generic.002,Trojan,0.88
+Ransom.LockBit.Sim,Ransomware,0.99
+Ransom.LockBit.Sim2,Ransomware,0.92
+Worm.Conficker.Sim,Worm,0.85
+Worm.NetTraveler,Worm,0.72
+Spy.KeyLogger.Sim,Spyware,0.78
+Spy.InfoStealer,Spyware,0.83
+Adware.BundleOffer,Adware,0.35
+Adware.PopInject,Adware,0.42

@@ -5,7 +5,7 @@ GL_LIBS   = $(shell pkg-config --libs gl glu glut 2>/dev/null)
 MATH_LIBS = -lm
 
 # Headless core — no GL, no main. Tests link only these.
-CORE_SRC = src/entity.c src/world.c src/collision.c src/event.c src/animation.c
+CORE_SRC = src/entity.c src/world.c src/collision.c src/event.c src/animation.c src/loader.c
 
 # Full program — core + app/render/main.
 APP_SRC  = $(CORE_SRC) src/app.c src/render.c src/main.c

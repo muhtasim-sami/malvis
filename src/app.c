@@ -1,3 +1,4 @@
+#include "loader.h"
 #include "app.h"
 #include "collision.h"
 #include "event.h"
@@ -50,7 +51,15 @@ void app_init(void) {
     evt_queue_reset();
     evt_reset_handlers();
     evt_register(EVT_COLLISION, on_collision);
-    for (int i = 0; i < 12; i++) spawn_random_entity();
+    // for (int i = 0; i < 12; i++) spawn_random_entity();
+    
+    SampleTable table;
+    if (loader_read_csv("assets/config/samples.csv", &table) > 0) {
+        loader_spawn_world(&table, &g_world);
+    } else {
+        /* fallback: still show something if CSV missing */
+        for (int i = 0; i < 12; i++) spawn_random_entity();
+    }
 }
 
 World *app_world(void) { return &g_world; }
