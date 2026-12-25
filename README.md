@@ -1,4 +1,4 @@
-# malware-behavior-visualizer
+# MalVis — Collision-Driven Malware Visualizer
 
 ## Setup
 
@@ -12,3 +12,6 @@
     ```sh
     sudo pacman -S cmake pkgconf gdb valgrind
     ```
+
+2. **directory tree**
+    
