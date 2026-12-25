@@ -1,0 +1,10 @@
+#!/bin/bash
+
+	chmod +x malvis
+
+    if ! pgrep -x xwayland-satellite >/dev/null; then
+        rm -f /tmp/.X0-lock /tmp/.X11-unix/X0
+        xwayland-satellite :0 >/dev/null 2>&1 &
+        sleep 1
+    fi
+    DISPLAY=:0 ./malvis
